@@ -118,11 +118,7 @@ impl RepoDetails {
                 }
             })
             .collect();
-        if !val_ints.is_empty() && self.set_field(&nkey, Some(val_ints.clone())) {
-            return true;
-        };
-
-        false
+        !val_ints.is_empty() && self.set_field(&nkey, Some(val_ints.clone()))
     }
 }
 
