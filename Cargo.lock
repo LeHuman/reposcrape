@@ -1049,9 +1049,9 @@ checksum = "47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae"
 
 [[package]]
 name = "localsavefile"
-version = "0.2.19"
+version = "0.2.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e49033d606d03af6f250254f8b810866847af4b263d976b0bbd2a4939fe416e1"
+checksum = "99629d9ef26109efd1a0ec57cfa382e3d724dcffca5619ffd3c7ac3195c07e0a"
 dependencies = [
  "directories",
  "localsavefile-derive",
@@ -1062,9 +1062,9 @@ dependencies = [
 
 [[package]]
 name = "localsavefile-derive"
-version = "0.2.19"
+version = "0.2.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6fb2aa9d14be2744db86a0d2b69043a391f27aed03240a3c32e82a0af19b5d97"
+checksum = "49142f2c9acec6aabab782f87a9bee16936bbff93c53fd31ee26528f4b647a8a"
 dependencies = [
  "darling",
  "proc-macro2",
