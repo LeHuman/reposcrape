@@ -1,9 +1,19 @@
+## [0.1.11] - 2026-12-06
+
+### 🐛 Bug Fixes
+
+- :zap: Apply clippy and rustfmt autofixes
+
+### 💼 Other
+
+- *(deps)* Bump regex from 1.13.1 to 1.13.2
 ## [0.1.10] - 2026-11-08
 
 ### ⚙️ Miscellaneous Tasks
 
 - :construction_worker: Extend auto-merge with mechanical autofixes and Copilot bridge
 - :construction_worker: Drop Copilot bridge, comment on PR instead
+- :bookmark: Release v0.1.10
 ## [0.1.9] - 2026-11-07
 
 ### ⚙️ Miscellaneous Tasks
