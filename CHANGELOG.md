@@ -1,8 +1,29 @@
+## [0.1.12] - 2026-12-07
+
+### 🐛 Bug Fixes
+
+- :bug: Replace unmaintained chrono and serde_yaml
+- :zap: Apply clippy and rustfmt autofixes
+- :zap: Apply clippy and rustfmt autofixes
+
+### ⚙️ Miscellaneous Tasks
+
+- :construction_worker: Fix auto-merge and audit workflows
+- :construction_worker: Rebase before release push
+
+### 💼 Other
+
+- *(deps)* Bump actions/checkout from 4 to 7
+- *(deps)* Bump localsavefile from 0.2.19 to 0.2.21
 ## [0.1.11] - 2026-12-06
 
 ### 🐛 Bug Fixes
 
 - :zap: Apply clippy and rustfmt autofixes
+
+### ⚙️ Miscellaneous Tasks
+
+- :bookmark: Release v0.1.11
 
 ### 💼 Other
 
