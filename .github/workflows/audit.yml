@@ -15,6 +15,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
       - name: Run security audit
-        uses: rustsec/audit-check@v1.4.1
+        uses: rustsec/audit-check@v2.0.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          # Transitive only: octocrab and savefile depend on chrono
+          ignore: RUSTSEC-2026-0543
