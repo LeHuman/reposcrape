@@ -23,11 +23,11 @@ jobs:
           if [ -z "$LATEST_TAG" ]; then
             echo "No tags found, releasing"
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
-          elif [ "$(git rev-list "$LATEST_TAG"..HEAD --count)" -gt 0 ]; then
-            echo "Found commits since $LATEST_TAG, releasing"
+          elif [ -n "$(git diff --name-only "$LATEST_TAG"..HEAD -- . ':(exclude)CHANGELOG.md' ':(exclude).github' ':(exclude).vscode' | head -n 1)" ]; then
+            echo "Found dependency/source changes since $LATEST_TAG, releasing"
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
           else
-            echo "No commits since $LATEST_TAG"
+            echo "Only automation/changelog changes since $LATEST_TAG, skipping"
             echo "has_changes=false" >> "$GITHUB_OUTPUT"
           fi
   auto-release:

@@ -45,7 +45,7 @@ pub async fn fetch_language_colors() -> Result<HashMap<String, String>, Box<dyn 
     }
 
     // Parse the YAML content
-    let languages: HashMap<String, Language> = serde_yaml::from_str(&response)?;
+    let languages: HashMap<String, Language> = serde_saphyr::from_str(&response)?;
 
     // Create a map of language to color code, filtering out languages without a color
     let mut language_colors = HashMap::new();

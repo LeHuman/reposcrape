@@ -13,12 +13,12 @@ license = "MIT OR Apache-2.0"
 octocrab = "0.54.9"
 tokio = { version = "1.54.1", features = ["full"] }
 serde_json = "1.0.154"
-chrono = "0.4.45"
 regex = "1.13.1"
 set_field = "0.1.1"
 reqwest = { version = "0.13.5", features = ["json"] }
 serde = { version = "1.0.229", features = ["derive"] }
-serde_yaml = "0.9.34"
+serde-saphyr = "3.0.0"
+time = { version = "0.3.55", features = ["formatting", "parsing"] }
 tracing = "0.1.44"
 localsavefile = { version = "0.2.19" }
 savefile = { version = "0.20.6", features = ["compression", "derive", "serde"] }
